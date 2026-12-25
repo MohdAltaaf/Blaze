@@ -21,7 +21,7 @@ public class MeleeEnemy : Enemy
 
     public override void Move()
     {
-        if(player == null)
+        if(player == null || rb == null)
             return;
 
         target = (Vector2)player.transform.position;
@@ -47,7 +47,7 @@ public class MeleeEnemy : Enemy
 
     public override void Attack()
     {
-        throw new System.NotImplementedException();
+        Debug.Log("Melee Attack");
     }
   
   
